@@ -1,0 +1,22 @@
+<beans
+	xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:aop="http://www.springframework.org/schema/aop"
+	xsi:schemaLocation=" http://www.springframework.org/schema/aop https://www.springframework.org/schema/aop/spring-aop-4.3.xsd
+		http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<!-- aop 적용하기 -->
+	<!-- <bean id="logger" class="com.bs.spring.common.aop.LoggerAspect"/>
+	<aop:config>
+		<aop:aspect ref="logger">
+			<aop:pointcut expression="execution(* com.bs.spring.model.service..search*(..))" id="demopoint"/>
+			<aop:before method="before" pointcut-ref="demopoint"/>
+			<aop:after method="after" pointcut-ref="demopoint"/>
+		</aop:aspect>
+	</aop:config> -->
+	
+	<!-- 어노테이션 방식 -->
+	<aop:aspectj-autoproxy/>
+	
+	
+</beans>
